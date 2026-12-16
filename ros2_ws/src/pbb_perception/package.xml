@@ -1,0 +1,17 @@
+<package format="3">
+  <name>pbb_perception</name>
+  <version>0.2.0</version>
+  <description>Camera and lidar perception</description>
+  <maintainer email="team@example.com">PBB</maintainer>
+  <license>Proprietary</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>pp_interfaces</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

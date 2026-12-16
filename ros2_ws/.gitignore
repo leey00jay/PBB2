@@ -1,6 +1,0 @@
-build/
-install/
-log/
-verification_logs/
-__pycache__/
-*.pyc

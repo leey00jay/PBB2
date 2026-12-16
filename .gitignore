@@ -1,12 +1,10 @@
 .venv/
 runs/
+data/
 __pycache__/
 *.pyc
 .pytest_cache/
 ros2_ws/build/
 ros2_ws/install/
 ros2_ws/log/
-ros2_topic_demo/verification_logs/
 *.egg-info/
-# Local ZIP assets for GitHub Releases; keep large data out of Git history.
-github_share/

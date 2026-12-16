@@ -1,0 +1,4 @@
+{
+  "traffic_light_source": "v2x",
+  "camera": {"width":960, "height":540, "fov_deg":90, "x_m":1.6, "z_m":1.7, "pitch_deg":0}
+}

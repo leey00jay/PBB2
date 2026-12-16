@@ -1,0 +1,158 @@
+{
+ "note": "연출기 전용. 인지·판단·제어는 읽지 않는다. s는 config/route.json 경로 진행 거리(m).",
+ "route_file": "config/route.json",
+ "zones": [
+  {
+   "name": "S1",
+   "title": "우천·야간",
+   "s_start": 0,
+   "s_end": 190
+  },
+  {
+   "name": "S2",
+   "title": "블랙아이스",
+   "s_start": 190,
+   "s_end": 268
+  },
+  {
+   "name": "S3",
+   "title": "역주행 차량",
+   "s_start": 268,
+   "s_end": 400
+  },
+  {
+   "name": "S5",
+   "title": "돌발 보행자",
+   "s_start": 470,
+   "s_end": 600
+  },
+  {
+   "name": "S4",
+   "title": "전방 카메라 오염",
+   "s_start": 680,
+   "s_end": 772
+  }
+ ],
+ "zone_start_offset_m": 40,
+ "weather_presets": {
+  "rain_night": {
+   "cloudiness": 90,
+   "precipitation": 70,
+   "precipitation_deposits": 60,
+   "wetness": 90,
+   "wind_intensity": 30,
+   "sun_altitude_angle": -20,
+   "sun_azimuth_angle": 0,
+   "fog_density": 5,
+   "fog_distance": 40
+  },
+  "wet_night": {
+   "cloudiness": 60,
+   "precipitation": 0,
+   "precipitation_deposits": 40,
+   "wetness": 70,
+   "wind_intensity": 10,
+   "sun_altitude_angle": -20,
+   "sun_azimuth_angle": 0,
+   "fog_density": 5,
+   "fog_distance": 40
+  },
+  "dawn": {
+   "cloudiness": 30,
+   "precipitation": 0,
+   "precipitation_deposits": 10,
+   "wetness": 30,
+   "wind_intensity": 5,
+   "sun_altitude_angle": 3,
+   "sun_azimuth_angle": 90,
+   "fog_density": 10,
+   "fog_distance": 60
+  },
+  "day": {
+   "cloudiness": 10,
+   "precipitation": 0,
+   "precipitation_deposits": 0,
+   "wetness": 0,
+   "wind_intensity": 5,
+   "sun_altitude_angle": 60,
+   "sun_azimuth_angle": 90,
+   "fog_density": 0,
+   "fog_distance": 0
+  }
+ },
+ "weather": [
+  {
+   "at_s": 0,
+   "preset": "rain_night",
+   "blend_s": 0
+  },
+  {
+   "at_s": 185,
+   "preset": "wet_night",
+   "blend_s": 4
+  },
+  {
+   "at_s": 252,
+   "preset": "dawn",
+   "blend_s": 4
+  },
+  {
+   "at_s": 268,
+   "preset": "day",
+   "blend_s": 5
+  }
+ ],
+ "first_red_light": {
+  "note": "첫 교차로 연출: 접근 때 신호 그룹 RED 고정. 시연은 실행 번호로 정지 3~10초를 뽑고 최대 대기도 같은 만큼 연장한다. 정지 완료·정지선 통과·최대 시간 중 먼저 충족하면 해당 신호 GREEN 고정. 교차로를 지난 뒤 원래 주기로 복귀.",
+  "opendrive_id": "958",
+  "junction_entry_s": 128.92,
+  "stop_line_s": 130.5,
+  "trigger_s": 74.5,
+  "max_red_s": 15.0,
+  "stopped_hold_s": 3.0
+ },
+ "S2_ice": {
+  "s_start": 214,
+  "s_end": 252,
+  "friction": 0.19,
+  "marker": "차량 원점이 마찰 상자 안에 있을 때 HUD 구간명 옆에 표시. 도로에는 콘을 놓지 않음",
+  "note_friction": "12/16 00:36~00:38 실측 friction_S2_019_20261216_003653: 28km/h 제동 평균 감속 마름 13.06 / 0.19 1.54 m/s², 정지거리 3.3 / 20.4m. 시험 조향기 29km/h 곡선 0.19 옆미끄럼 3.9°·중심 0.30m(마름 1.3°·0.04m). 이전 12/15 23:38~23:39 실측(파일 이름 2345): 0.25 2.0, 0.2 1.6, 0.18 1.5 m/s². 0.19는 12/16 00:3x에 끔/켬을 반복해 정했다."
+ },
+ "S3_oncoming": {
+  "note": "주차차 없는 편도 2차로. avoid_space_s는 기존 평가의 회피 구간이며 갓길은 직선 전체가 비어 있다.",
+  "avoid_space_s": [
+   300,
+   342
+  ],
+  "oncoming_type": "vehicle.audi.a2",
+  "oncoming_speed_kmh": 30.0,
+  "oncoming_spawn_s": 375,
+  "trigger_gap_m": 75.0,
+  "trigger_ego_s": 290,
+  "minimum_approach_kmh": 45.0,
+  "latest_trigger_ego_s": 299,
+  "despawn_behind_m": 60.0,
+  "check": "s=290부터 45km/h에 이르면 즉시 출발. 저속 시험에서도 s=299까지 출발해 약 69m에서 검출될 여유를 둔다. 50km/h 등속이면 30~40km/h 상대와 s=337.2~346.5에서 만난다."
+ },
+ "S5_pedestrian": {
+  "van_s": 552,
+  "pedestrian_s": 557,
+  "pedestrian_speed_mps": 2.0,
+  "trigger_margin_m": 6.0,
+  "assumed_decel_mps2": 5.0,
+  "reaction_s": 0.4,
+  "follower_gap_m": 40,
+  "follower_spawn_ego_s": 470,
+  "follower_release_s": 640
+ },
+ "S4_contamination": {
+  "trigger_ego_s": 685,
+  "grow_s": 2.5,
+  "style": "ink",
+  "shoulder_space_s": [
+   695,
+   770
+  ],
+  "note": "교차로 516을 벗어난 뒤 도로 4, 8, 1의 연속 갓길. 50km/h에서 고장 판정까지 1.5초가 걸려도 64m 이상 남는다."
+ }
+}

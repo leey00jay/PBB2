@@ -1,0 +1,12 @@
+{
+  "normal_speed_kmh": 50,
+  "curve_lateral_accel_mps2": 2.0,
+  "return_signal_s": 2.0,
+  "ice_caution": {
+    "start_s": 190.0,
+    "end_s": 268.0,
+    "settle_before_m": 15.0,
+    "limit_kmh": 30.0
+  },
+  "xodr": "/home/leey00jae/CARLA/CarlaUE4/Content/Carla/Maps/OpenDrive/Town10HD.xodr"
+}

@@ -22,3 +22,13 @@ geometry_msgs/Point stop_target
 # Highest-priority stopping request; not a raw brake actuator value.
 bool emergency_stop
 string reason
+# 0.2.0: signals the planner requests from the vehicle (applied via /control).
+bool hazard_lights
+bool horn
+# 0.3.0: turn signal the planner requests when changing lanes; hazard_lights takes priority.
+int8 TURN_NONE=0
+int8 TURN_LEFT=1
+int8 TURN_RIGHT=2
+int8 turn_signal
+# Which lane geometry the path came from: camera, map, fused, or none.
+string path_source

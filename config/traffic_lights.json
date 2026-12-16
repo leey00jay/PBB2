@@ -1,0 +1,170 @@
+{
+ "map": "Town10HD",
+ "frame": "map",
+ "note": "고정 정보만(HD맵 층). 신호 상태 없음. stop_line은 자차 차로 정지선, heads는 신호등 머리(상자 중심)",
+ "source": "CARLA 0.9.16 OpenDRIVE junction entry, trf_1 HUD painted lines, get_light_boxes",
+ "lights": [
+  {
+   "opendrive_id": "958",
+   "route_s_stop_line": 130.5,
+   "stop_line": {
+    "x": 109.5895,
+    "y": -40.632,
+    "z": 0.0,
+    "yaw": 1.56398
+   },
+   "road_id": 2,
+   "lane_id": -2,
+   "lane_width_m": 3.5,
+   "pole": {
+    "x": 114.452,
+    "y": -21.196,
+    "z": 0.254
+   },
+   "heads": [
+    {
+     "x": 114.829,
+     "y": -21.246,
+     "z": 4.054,
+     "height_m": 1.408,
+     "width_m": 0.968
+    },
+    {
+     "x": 105.152,
+     "y": -21.626,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": 108.952,
+     "y": -21.626,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": 114.452,
+     "y": -21.288,
+     "z": 1.334,
+     "height_m": 0.201,
+     "width_m": 0.1
+    }
+   ],
+   "group_opendrive_ids": [
+    "957",
+    "958",
+    "959"
+   ],
+   "junction_entry_s": 128.92
+  },
+  {
+   "opendrive_id": "943",
+   "route_s_stop_line": 357.9,
+   "stop_line": {
+    "x": -28.028,
+    "y": 68.2869,
+    "z": 0.0,
+    "yaw": 3.13118
+   },
+   "road_id": 7,
+   "lane_id": 2,
+   "lane_width_m": 3.5,
+   "pole": {
+    "x": -46.172,
+    "y": 73.557,
+    "z": 0.254
+   },
+   "heads": [
+    {
+     "x": -46.122,
+     "y": 73.934,
+     "z": 4.054,
+     "height_m": 1.408,
+     "width_m": 0.968
+    },
+    {
+     "x": -45.742,
+     "y": 64.257,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": -45.742,
+     "y": 68.057,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": -46.08,
+     "y": 73.557,
+     "z": 1.334,
+     "height_m": 0.201,
+     "width_m": 0.1
+    }
+   ],
+   "group_opendrive_ids": [
+    "943",
+    "944",
+    "945"
+   ],
+   "junction_entry_s": 357.6
+  },
+  {
+   "opendrive_id": "962",
+   "route_s_stop_line": 492.7,
+   "stop_line": {
+    "x": -113.7387,
+    "y": 0.2267,
+    "z": 0.0,
+    "yaw": -1.58201
+   },
+   "road_id": 6,
+   "lane_id": 2,
+   "lane_width_m": 3.5,
+   "pole": {
+    "x": -119.238,
+    "y": -19.004,
+    "z": 0.254
+   },
+   "heads": [
+    {
+     "x": -119.615,
+     "y": -18.954,
+     "z": 4.054,
+     "height_m": 1.408,
+     "width_m": 0.968
+    },
+    {
+     "x": -109.938,
+     "y": -18.574,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": -113.738,
+     "y": -18.574,
+     "z": 5.154,
+     "height_m": 1.187,
+     "width_m": 0.401
+    },
+    {
+     "x": -119.238,
+     "y": -18.913,
+     "z": 1.334,
+     "height_m": 0.201,
+     "width_m": 0.1
+    }
+   ],
+   "group_opendrive_ids": [
+    "960",
+    "961",
+    "962"
+   ],
+   "junction_entry_s": 490.6
+  }
+ ]
+}

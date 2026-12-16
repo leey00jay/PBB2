@@ -1,0 +1,29 @@
+{
+  "wheelbase_m": 2.86047,
+  "max_steer_angle_rad": 1.22173034,
+  "steering_curve_kmh": [[0.0, 1.0], [20.0, 0.9], [60.0, 0.8], [120.0, 0.7]],
+  "max_speed_mps": 14.0,
+  "max_throttle": 0.8,
+  "stop_line_margin_m": 3.2,
+  "stop_point_margin_m": 0.8,
+  "slip_compensation": true,
+  "slip": {
+    "yaw_enter": 0.06,
+    "yaw_exit": 0.035,
+    "beta_enter": 0.11,
+    "beta_exit": 0.085,
+    "rear_enter": 0.03,
+    "rear_speed_enter": 0.18,
+    "rear_s": 0.05,
+    "coast": true,
+    "decel_mps2": 0.2,
+    "neutral_throttle": 0.44,
+    "enter_s": 0.15,
+    "exit_s": 0.35,
+    "recover_s": 0.8,
+    "gain_s": 0.3,
+    "rate_rad_s": 0.45,
+    "brake": 0.06,
+    "speed_ratio": 0.7
+  }
+}

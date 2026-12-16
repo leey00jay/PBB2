@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>pp_interfaces</name>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <description>Shared perception, planning and control interfaces for the PP CARLA project.</description>
   <maintainer email="pp-team@example.com">PP Team</maintainer>
   <license>TODO</license>
